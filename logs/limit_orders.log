@@ -1,0 +1,10 @@
+LIMIT ORDER REQUEST | symbol=BTCUSDT side=SELL quantity=0.001 price=100000
+LIMIT ORDER RESPONSE | {'status': 'NEW'}
+LIMIT ORDER REQUEST | symbol=BTCUSDT side=SELL quantity=0.001 price=100000
+LIMIT ORDER RESPONSE | {'status': 'NEW'}
+LIMIT ORDER REQUEST | symbol=BTCUSDT side=SELL quantity=0.001 price=100000
+LIMIT ORDER RESPONSE | {'status': 'NEW'}
+LIMIT ORDER REQUEST | symbol=BTCUSDT side=SELL quantity=0.001 price=100000
+LIMIT ORDER RESPONSE | {'status': 'NEW'}
+LIMIT ORDER REQUEST | symbol=BTCUSDT side=SELL quantity=0.001 price=100000
+LIMIT ORDER RESPONSE | {'status': 'NEW'}

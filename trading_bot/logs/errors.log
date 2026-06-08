@@ -1,0 +1,4 @@
+2026-06-08 23:45:30,179 | ERROR | BINANCE API ERROR | APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-06-08 23:45:32,363 | ERROR | BINANCE API ERROR | APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-06-08 23:45:34,691 | ERROR | BINANCE API ERROR | APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-06-08 23:45:34,691 | ERROR | MARKET ORDER FAILED | APIError(code=-2015): Invalid API-key, IP, or permissions for action

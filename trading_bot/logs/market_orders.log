@@ -1,0 +1,2 @@
+MARKET ORDER REQUEST | symbol=BTCUSDT side=BUY quantity=0.001
+MARKET ORDER FAILED | APIError(code=-2015): Invalid API-key, IP, or permissions for action
